@@ -1,3 +1,3 @@
 # my::vector
 
-A hand-written implementation of `libc++`'s `std::vector`
+A minimalistic implementation of `libc++`'s `std::vector`
