@@ -1,2 +1,3 @@
 # my-vector
-An MVP implementation of \`libc++\`'s \`std::vector\`
+
+A hand-written MVP implementation of `libc++`'s `std::vector`
